@@ -4,3 +4,7 @@
 
 * [freeCodeCamp - Website full of articles about all things related to programming. ](https://guide.freecodecamp.org/)
 
+* [Reddit - Learn to code, getting started](https://www.reddit.com/r/learnprogramming/wiki/faq#wiki_getting_started)
+
+
+
